@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tasqmate": {
+      "type": "http",
+      "url": "https://tasqmate.com/mcp"
+    }
+  }
+}

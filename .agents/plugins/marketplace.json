@@ -1,0 +1,12 @@
+{
+  "name": "tasqmate",
+  "interface": { "displayName": "Tasqmate" },
+  "plugins": [
+    {
+      "name": "tasqmate",
+      "source": { "source": "local", "path": "./plugins/tasqmate" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

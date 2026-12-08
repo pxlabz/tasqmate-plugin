@@ -1,0 +1,19 @@
+{
+  "name": "tasqmate",
+  "version": "1.0.0",
+  "description": "Tasqmate's MCP server, signed in with your Tasqmate account, and two skills for the work-on-a-task loop: work-on and wrap-up.",
+  "author": { "name": "Tasqmate", "url": "https://tasqmate.com" },
+  "homepage": "https://tasqmate.com",
+  "repository": "https://github.com/pxlabz/tasqmate-plugin",
+  "license": "MIT",
+  "keywords": ["tasqmate", "tasks", "issues", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tasqmate",
+    "shortDescription": "Work on Tasqmate tasks from Codex",
+    "developerName": "Tasqmate",
+    "category": "Productivity",
+    "websiteURL": "https://tasqmate.com"
+  }
+}

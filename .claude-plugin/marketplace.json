@@ -1,0 +1,13 @@
+{
+  "name": "tasqmate",
+  "description": "Tasqmate's plugin for Claude Code.",
+  "owner": { "name": "Tasqmate", "url": "https://tasqmate.com" },
+  "plugins": [
+    {
+      "name": "tasqmate",
+      "source": "./plugins/tasqmate",
+      "description": "Tasqmate's MCP server, signed in with your Tasqmate account, and the work-on and wrap-up skills.",
+      "category": "productivity"
+    }
+  ]
+}
