@@ -50,6 +50,7 @@ Raise `version` in both manifests on every change: Claude Code and Codex compare
 whether an installed copy needs updating. Before pushing, check it with:
 
 ```sh
+bun validate.ts
 claude plugin validate --strict plugins/tasqmate
 claude plugin validate --strict .
 ```
